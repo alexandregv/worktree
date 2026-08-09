@@ -36,7 +36,7 @@ repos:
       - id: checkmake
 
   - repo: https://github.com/sirwart/ripsecrets
-    rev: 4bdd9b0 # This commit adds intra42 secret matcher, not tagged yet
+    rev: v0.1.11
     hooks:
       - id: ripsecrets
 
