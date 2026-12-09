@@ -185,4 +185,10 @@ This repository also provides a [pre-commit](https://pre-commit.com/) hook, **wh
 
 ## Stargazers over time
 
-[![Stargazers over time](https://starchart.cc/alexandregv/worktree.svg?variant=adaptive)](https://starchart.cc/alexandregv/worktree)
+<a href="https://www.star-history.com/?repos=alexandregv%2Fworktree&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=alexandregv/worktree&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=alexandregv/worktree&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=alexandregv/worktree&type=date&legend=bottom-right" />
+ </picture>
+</a>
