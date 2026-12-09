@@ -19,7 +19,7 @@
 
 - [x] Basic features (help, static completion, aliases)
 - [x] Dynamic completion
-- [ ] `version` subcommand (tag and build date)
+- [x] `version` subcommand (tag and build date)
 
 ## Documentation
 
