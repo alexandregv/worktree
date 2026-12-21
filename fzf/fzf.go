@@ -12,7 +12,7 @@ func InitFzfOptions(inputs []string) (options *fzfLib.Options, err error) {
 			"--layout=reverse",
 
 			// Jump to a line with Space + <n>
-			"--bind=space:jump",
+			"--bind=space:jump,ctrl-j:down,ctrl-k:up",
 			"--jump-labels=0123456789;:,<.>/?'\"!@#$%^&*",
 
 			// Preview window with git log on the right
